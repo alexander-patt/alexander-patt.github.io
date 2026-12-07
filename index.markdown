@@ -32,9 +32,8 @@ I currently work on:
 
 I also contribute policy-oriented work, e.g.,
 
-* **Unterschiede in den Jahresverdiensten zwischen Männern und Frauen: Der Gender
-  Pay Gap wurde in der Coronakrise kleiner - außer bei niedrigen
-  Verdiensten** (with Bernd Fitzenberger and Anna Houštecká), in German, 
+* **Annual earnings difference between men and women: The gender pay gap narrowed during the coronavirus crisis - except for low earners**
+  (with Bernd Fitzenberger and Anna Houštecká), in German, 
   [IAB-Kurzbericht](https://iab.de/unterschiede-in-den-jahresverdiensten-zwischen-maennern-und-frauen-der-gender-pay-gap-wurde-in-der-coronakrise-kleiner-ausser-bei-niedrigen-verdiensten/)
 
 
