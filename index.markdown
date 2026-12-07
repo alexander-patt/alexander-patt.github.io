@@ -18,7 +18,7 @@ sorting.
    
 I currently work on:
 
-* **Home ownership and structural changes in the labour market** (with Bernd Fitzenberger)
+* **Home ownership and structural changes in the labour market** (with Bernd Fitzenberger) [Job market paper](files/housing.pdf)
 
 * **Labour market tightness and worker allocation across and within firms**
   (with Sabrina Genz and Alexandra Spitz-Oener)
