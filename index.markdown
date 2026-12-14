@@ -6,36 +6,36 @@ navtitle: Home
 ---
 
 
+![Image](files/profile.jpg){:height="200px" width="200px" style="float: right; margin-left: 15px;"}
 I am a postdoctoral researcher at the Institute for Employment Research (IAB),
 Germany. My primary research fields are labour economics, regional economics,
 and microeconomic theory. In my research, I focus on structural transformation
 of the labour markets and its implications for worker mobility, productivity and
 sorting.
 
-    
+
+
+   
 I currently work on:
 
-* **Home ownership and structural changes in the labour market** (with Bernd Fitzenberger)
+* **Home ownership and structural changes in the labour market** (with Bernd Fitzenberger) [[Job market paper]](files/housing.pdf)
 
 * **Labour market tightness and worker allocation across and within firms**
   (with Sabrina Genz and Alexandra Spitz-Oener)
-  
-* **Play stupid games, win stupid prizes** (with Katharina Hartinger)
+
+* **Play stupid games, win stupid prizes? Casino-based evidence on exploration
+  strategies and curiosity in a high-complexity game** (with Katharina
+  Hartinger)
 
 * **How to fix occupational information in the IAB Employment Biographies data following 2011 structural break**
  
 
-My publications up to now:
+I also contribute policy-oriented work, e.g.,
 
-* **International emigrant selection on occupational skills** (with Jens Ruhose,
-  Simon Wiederhold, and Miguel Flores), JEEA 2021
-  [[DOI]](https://doi.org/10.1093/jeea/jvaa032)
-  
-* **Complex problem-solving skills and innovativeness - evidence from occupational testing and regional data** 
-  (with Peer Ederer and Samuel Greiff), EJE 2016
+* **Annual earnings difference between men and women: The gender pay gap narrowed during the coronavirus crisis - except for low earners**
+  (with Bernd Fitzenberger and Anna Houštecká), in German, 
+  [IAB-Kurzbericht](https://iab.de/unterschiede-in-den-jahresverdiensten-zwischen-maennern-und-frauen-der-gender-pay-gap-wurde-in-der-coronakrise-kleiner-ausser-bei-niedrigen-verdiensten/)
 
-* **What do employers pay for employees' complex problem solving skills?**
-  (with Peer Ederer, Ljubica Nedelkoska, and Silvia Castellazzi), IJLE 2015 
 
 
 My full CV is available [here](files/cv-alexander-patt.pdf).

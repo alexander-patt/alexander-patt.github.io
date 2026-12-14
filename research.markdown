@@ -2,7 +2,7 @@
 layout: page
 title: Current Research
 navlevel: header
-navtitle: Research
+navtitle: Current Research
 position: 2
 
 
@@ -12,7 +12,7 @@ position: 2
 
 (Jointly with Bernd Fitzenberger)
 
-  Despite increased mortgage affordability and declining borrowing costs, home
+  *Abstract*: Despite increased mortgage affordability and declining borrowing costs, home
   ownership rates among early-career individuals in Germany have fallen since
   the early 2000s. We hypothesize that this trend is driven by a major shift in
   the composition of employment, namely, the rise of the service sector and the
@@ -24,11 +24,11 @@ position: 2
 
 (JEL J31, J62, R21, R23)
 
-### Play Stupid Games, Win Stupid Prizes
+### Play Stupid Games, Win Stupid Prizes? Casino-Based Evidence on Exploration Strategies and Curiosity in a High-Complexity Game
 
 (Jointly with Katharina Hartinger)
 
-  We use slot machine games to study strategy choice and learning
+  *Abstract*: We use slot machine games to study strategy choice and learning
   under high uncertainty. In this natural yet controlled setting,
   players choose and switch between three slot machine games with
   different (but unknown) winning chances for a fixed number of
@@ -53,7 +53,7 @@ position: 2
 
 (Jointly with Peer Ederer and Ljubica Nedelkoska)
 
-The standard Mincer model does not account for large differences in earnings
+*Abstract*: The standard Mincer model does not account for large differences in earnings
 across occupations.  We present an alternative learning-by-doing model that
 relates wages and skill development to the level of job complexity of a worker.
 Using administrative data on German labour market entrants, we find that wage
